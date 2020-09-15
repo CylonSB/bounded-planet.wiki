@@ -1,1 +1,1 @@
-Welcome to the bounded-planet wiki!
+Bounded Planet is an MMORTS with a focus on military logistics, slow paced combat and large scale strategy. A single game instance supports hundreds of players and lasts for a few months before a player is declared a winner.
